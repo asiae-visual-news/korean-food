@@ -467,7 +467,7 @@ html.mobile-reading body .ending .ending-text h2 .ending-line{display:inline!imp
 html.mobile-reading body .ending .ending-text h2 .ending-line+.ending-line:before{content:" "}
 }
 </style>
-<script>if(matchMedia('(max-width:767px)').matches && (matchMedia('(pointer:coarse)').matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)))document.documentElement.classList.add('mobile-reading');</script><style>html.v6-entry-active:not(.mobile-reading) .entry-run{height:300vh!important;height:300svh!important}html.v6-entry-active:not(.mobile-reading) .entry-sticky{height:100vh!important;height:100svh!important;position:sticky!important;top:0!important}</style><style id="v18-related-news">.hero-title .year-kicker{font-family:inherit;font-size:14px;font-weight:500;letter-spacing:.13em;color:inherit;margin:0 auto 12px;text-align:center;line-height:1.5}.related-news{box-sizing:border-box;width:min(100%,680px);margin:30px auto 0;padding:12px 0 0;border-top:1px solid currentColor;text-align:left;color:inherit;position:relative;z-index:2}.related-news .related-label{font-size:11px;letter-spacing:.12em;font-weight:600;opacity:.75;margin-bottom:7px}.related-news a{display:flex;align-items:baseline;gap:10px;justify-content:space-between;color:inherit;text-decoration:none;font-size:14px;line-height:1.65;font-weight:500;padding:6px 0;word-break:keep-all;overflow-wrap:anywhere}.related-news a:hover,.related-news a:focus-visible{text-decoration:underline}.related-arrow{flex:none;font-size:13px;opacity:.7}.demand-strip article .related-news{margin-top:18px}.demand-strip article .related-news a{font-size:13px}.entry-sticky .editorial-intro .related-news{margin-top:12px;padding-top:6px}.entry-sticky .editorial-intro .related-news a{font-size:12px;padding:2px 0;line-height:1.4}@media(max-width:650px){.hero-title .year-kicker{font-size:12px;margin-bottom:8px}.related-news{margin-top:22px}.related-news a{font-size:13px}.related-news .related-label{text-align:left}}</style><style id="v19-related-cards">
+<script>if(matchMedia('(max-width:767px)').matches)document.documentElement.classList.add('mobile-reading');</script><style>html.v6-entry-active:not(.mobile-reading) .entry-run{height:300vh!important;height:300svh!important}html.v6-entry-active:not(.mobile-reading) .entry-sticky{height:100vh!important;height:100svh!important;position:sticky!important;top:0!important}</style><style id="v18-related-news">.hero-title .year-kicker{font-family:inherit;font-size:14px;font-weight:500;letter-spacing:.13em;color:inherit;margin:0 auto 12px;text-align:center;line-height:1.5}.related-news{box-sizing:border-box;width:min(100%,680px);margin:30px auto 0;padding:12px 0 0;border-top:1px solid currentColor;text-align:left;color:inherit;position:relative;z-index:2}.related-news .related-label{font-size:11px;letter-spacing:.12em;font-weight:600;opacity:.75;margin-bottom:7px}.related-news a{display:flex;align-items:baseline;gap:10px;justify-content:space-between;color:inherit;text-decoration:none;font-size:14px;line-height:1.65;font-weight:500;padding:6px 0;word-break:keep-all;overflow-wrap:anywhere}.related-news a:hover,.related-news a:focus-visible{text-decoration:underline}.related-arrow{flex:none;font-size:13px;opacity:.7}.demand-strip article .related-news{margin-top:18px}.demand-strip article .related-news a{font-size:13px}.entry-sticky .editorial-intro .related-news{margin-top:12px;padding-top:6px}.entry-sticky .editorial-intro .related-news a{font-size:12px;padding:2px 0;line-height:1.4}@media(max-width:650px){.hero-title .year-kicker{font-size:12px;margin-bottom:8px}.related-news{margin-top:22px}.related-news a{font-size:13px}.related-news .related-label{text-align:left}}</style><style id="v19-related-cards">
 .related-news.related-cards{display:block!important;width:min(100%,860px)!important;max-width:100%!important;margin:42px auto 48px!important;padding:0!important;text-align:left!important;box-sizing:border-box!important;border:0!important;min-width:0!important}
 .related-cards .related-label{font-size:13px!important;letter-spacing:.08em!important;margin:0 0 14px!important;font-weight:700!important;text-align:left!important}
 .related-card-grid{display:grid!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:14px;min-width:0;align-items:stretch}
@@ -561,7 +561,23 @@ html.mobile-reading body .ending .ending-text h2 .ending-line+.ending-line:befor
 html body footer.ending p.source{text-align:left!important}
 }
 </style>
-</head>
+<style id="v27-mobile-final">
+@media(max-width:767px){
+html body main#story section.intro.editorial-intro{display:flex!important;flex-direction:column!important;align-items:center!important;gap:12px!important;height:auto!important;min-height:0!important;overflow:visible!important}
+html body main#story section.intro.editorial-intro>.reading{display:contents!important}
+html body main#story section.intro.editorial-intro>.reading>h2{order:-2!important;text-align:center!important;opacity:1!important;transform:none!important}
+html body main#story section.intro.editorial-intro>.scene.feast{order:-1!important}
+html body main#story section.intro.editorial-intro>.reading>p{order:0!important}
+html body main#story section.labor .reading h2,html body main#story section.labor .reading h2 span,html body main#story section.labor .reading.staff-copy p,html body main#story section.price .reading h2,html body main#story section.demand .reading h2,html body footer.ending .ending-text h2,html body footer.ending .ending-text h2 span.ending-line{text-align:center!important;margin-inline:auto!important}
+html body footer.ending .ending-text h2 span.ending-line{display:block!important}
+html body footer.ending .ending-text h2 span.ending-line:before{content:none!important}
+html body footer.ending p.source{text-align:left!important}
+html body .related-news.related-cards .related-card-grid{display:flex!important;flex-direction:column!important;overflow:visible!important;gap:10px!important;max-height:none!important}
+html body .related-news.related-cards .related-card-grid>a.related-card,html body .demand-strip article .related-news.related-cards .related-card-grid>a.related-card{width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;flex-direction:row!important;align-items:center!important;overflow:visible!important;aspect-ratio:auto!important}
+html body .related-news.related-cards .related-card-grid>a.related-card .related-card-title{display:block!important;overflow:visible!important;-webkit-line-clamp:unset!important;max-height:none!important;white-space:normal!important}
+html body .demand-strip article .related-news.related-cards{width:100%!important;max-width:100%!important}
+}
+</style></head>
 <body style="background:#f5f0e5">
 <svg aria-hidden="true" class="filter-defs" focusable="false" height="0" width="0" xmlns="http://www.w3.org/2000/svg"><defs>
 <filter color-interpolation-filters="sRGB" height="100%" id="warm-ink" width="100%" x="0%" y="0%"><fecolormatrix result="ink" type="matrix" values="0 0 0 0 .075   0 0 0 0 .075   0 0 0 0 .075   -.2126 -.7152 -.0722 0 1"></fecolormatrix><fecomposite in="ink" in2="SourceGraphic" operator="in"></fecomposite></filter>
@@ -589,9 +605,9 @@ html body footer.ending p.source{text-align:left!important}
 <section class="closures"><div aria-hidden="true" class="v6-chapter-icon"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 48 48"><path d="M5 12h38v30H5zM3 12l5-7h32l5 7M9 19h30M9 25h30M9 31h30M9 37h30"></path></svg></div>
 <div class="closure-head">
 <h2>하나둘 닫히는 식당의 문</h2>
-<p class="stat-label">문을 닫은 국내 한식당</p>
+<p class="stat-label">지난해 문을 닫은 국내 한식당</p>
 <div class="huge-number">7,000<span>곳 이상</span></div>
-<p class="note">BBC 보도 기준 · 지난해 최소 폐업 수</p>
+
 </div>
 <div aria-label="닫힌 식당 그림 7개, 각각 최소 1000곳을 나타냄" class="shop-stamps" id="shutters" role="img"><div class="shop-stamp" style="--i:0"><div aria-hidden="true" class="ink-icon a c4"></div></div><div class="shop-stamp" style="--i:1"><div aria-hidden="true" class="ink-icon a c4"></div></div><div class="shop-stamp" style="--i:2"><div aria-hidden="true" class="ink-icon a c4"></div></div><div class="shop-stamp" style="--i:3"><div aria-hidden="true" class="ink-icon a c4"></div></div><div class="shop-stamp" style="--i:4"><div aria-hidden="true" class="ink-icon a c4"></div></div><div class="shop-stamp" style="--i:5"><div aria-hidden="true" class="ink-icon a c4"></div></div><div class="shop-stamp" style="--i:6"><div aria-hidden="true" class="ink-icon a c4"></div></div></div>
 <p class="note stamp-note">그림 1개 = 한식당 1000곳</p>
