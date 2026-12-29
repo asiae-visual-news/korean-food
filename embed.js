@@ -6,6 +6,7 @@
   if (!host || host.dataset.koreanFoodMounted) return;
   host.dataset.koreanFoodMounted = '1';
   const url = new URL('index.html', script.src);
+  url.searchParams.set('v', new URL(script.src).searchParams.get('v') || '28');
   const link = document.createElement('a');
   link.href = url.href; link.target = '_blank'; link.rel = 'noopener';
   link.textContent = '비주얼뉴스 새 창에서 보기';
@@ -13,7 +14,7 @@
   const stage = document.createElement('div');
   Object.assign(stage.style, {position:'relative',width:'100%',background:'#f5f0e5',overflow:'hidden'});
   const frame = document.createElement('iframe');
-  frame.title = '세계가 찾는 한식, 문 닫는 한식당';
+  frame.title = '세계가 찾는 한식 문 닫는 한식당';
   frame.setAttribute('scrolling','no');
   Object.assign(frame.style,{display:'block',position:'absolute',top:'0',left:'0',width:'100%',border:'0',margin:'0',background:'#f5f0e5'});
   let ready=false, pending=false, height=0, viewport=0, observer;
@@ -46,7 +47,7 @@
   }
   function schedule(){if(!pending){pending=true;requestAnimationFrame(layout);}}
   function fallback(){ready=false;stage.remove();link.hidden=false;host.style.width='';host.style.marginLeft='';host.style.maxWidth='';}
-  fetch(url.href,{mode:'cors',credentials:'omit'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.text();}).then(html=>{
+  fetch(url.href,{mode:'cors',credentials:'omit',cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.text();}).then(html=>{
     const parsed=new DOMParser().parseFromString(html,'text/html');
     const base=parsed.createElement('base');base.href=url.href;parsed.head.prepend(base);
     frame.style.height=window.innerHeight+'px';
