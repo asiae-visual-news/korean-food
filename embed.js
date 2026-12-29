@@ -6,7 +6,7 @@
   if (!host || host.dataset.koreanFoodMounted) return;
   host.dataset.koreanFoodMounted = '1';
   const url = new URL('index.html', script.src);
-  url.searchParams.set('v', new URL(script.src).searchParams.get('v') || '28');
+  url.searchParams.set('v', new URL(script.src).searchParams.get('v') || '29');
   const link = document.createElement('a');
   link.href = url.href; link.target = '_blank'; link.rel = 'noopener';
   link.textContent = '비주얼뉴스 새 창에서 보기';
@@ -43,7 +43,8 @@
     if(next!==height){height=next;stage.style.height=height+'px';}
     const y=Math.max(0,Math.min(height-h,-stage.getBoundingClientRect().top));
     frame.style.transform='translate3d(0,'+y+'px,0)';
-    if(Math.abs(frame.contentWindow.scrollY-y)>0.5)frame.contentWindow.scrollTo(0,y);
+    if(Math.abs(frame.contentWindow.scrollY-y)>0.5)frame.contentWindow.scrollTo({top:y,left:0,behavior:'instant'});
+    frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('korean-food-scroll'));
   }
   function schedule(){if(!pending){pending=true;requestAnimationFrame(layout);}}
   function fallback(){ready=false;stage.remove();link.hidden=false;host.style.width='';host.style.marginLeft='';host.style.maxWidth='';}
