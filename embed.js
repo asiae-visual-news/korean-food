@@ -1,4 +1,4 @@
-/* korean-food | fullbleed + synchronized scroll | v1 */
+/* korean-food | fullbleed + synchronized scroll | v2 */
 (() => {
   'use strict';
   const script = document.currentScript;
@@ -21,8 +21,19 @@
     pending=false;
     if(!ready)return;
     const w=document.documentElement.clientWidth;
-    host.style.width=w+'px'; host.style.maxWidth='none'; host.style.marginLeft='0px'; host.style.marginRight='0px';
-    host.style.marginLeft=(-host.getBoundingClientRect().left)+'px';
+    for(let el=host.parentElement;el && el!==document.body && el!==document.documentElement;el=el.parentElement){
+      const cs=getComputedStyle(el);
+      if(cs.overflowX!=='visible'||cs.overflowY!=='visible') el.style.setProperty('overflow','visible','important');
+      if(cs.contain.includes('paint')||cs.contain==='strict'||cs.contain==='content') el.style.setProperty('contain','none','important');
+      if(cs.clipPath!=='none') el.style.setProperty('clip-path','none','important');
+    }
+    const props={width:w+'px','max-width':'none','min-width':'0','box-sizing':'border-box',display:'block',position:'relative',padding:'0',border:'0','margin-left':'0px','margin-right':'0px','flex-shrink':'0',overflow:'visible'};
+    for(const [k,v] of Object.entries(props))host.style.setProperty(k,v,'important');
+    host.style.setProperty('margin-left',(-host.getBoundingClientRect().left)+'px','important');
+    stage.style.setProperty('width','100%','important');
+    stage.style.setProperty('max-width','none','important');
+    frame.style.setProperty('width','100%','important');
+    frame.style.setProperty('max-width','none','important');
     const h=window.innerHeight;
     if(viewport!==h){viewport=h;frame.style.height=h+'px';}
     const d=frame.contentDocument;
