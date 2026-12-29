@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#f2ede2" name="theme-color"/>
 <meta content="light" name="color-scheme"/>
-<title>세계가 찾는 한식, 문 닫는 한식당</title>
+<title>세계가 찾는 한식 문 닫는 한식당</title>
 <meta content="세계적인 인기를 얻은 한식. 왜 정작 한국의 전통 한식당은 버티기 어려워졌을까." name="description"/>
 <!-- Embedded Noto Serif CJK font subset license:
  SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
@@ -249,7 +249,7 @@ main#story>section.intro .reading{padding-bottom:0!important}
 @media(prefers-reduced-motion:reduce){.v6-entry-active .entry-run{height:auto!important}.v6-entry-active main#story>section.intro{top:0;margin-top:0!important;min-height:0!important}}
 </style><style id="v12-stationary-entry">
 .v6-entry-active .entry-run{height:300svh!important}
-.v6-entry-active .entry-sticky>.intro{position:absolute!important;inset:0!important;margin:0!important;width:100%!important;max-width:none!important;min-height:0!important;display:flex!important;flex-direction:column;justify-content:center!important;align-items:center;gap:14px!important;padding:12px 20px 22px!important;background:#f1e7d3;z-index:5;opacity:0;visibility:hidden;pointer-events:none;transform:none!important;animation:none!important;transition:opacity .55s ease,visibility 0s linear .55s;overflow:auto;}
+.v6-entry-active .entry-sticky>.intro{position:absolute!important;inset:0!important;margin:0!important;width:100%!important;max-width:none!important;min-height:0!important;display:flex!important;flex-direction:column;justify-content:center!important;align-items:center;gap:14px!important;padding:12px 20px 22px!important;background:#f1e7d3;z-index:5;opacity:0;visibility:hidden;pointer-events:none;transform:none!important;animation:none!important;transition:opacity .55s ease,visibility 0s linear .55s;overflow:hidden;}
 .v6-entry-active .entry-sticky>.intro.intro-ready{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .55s ease,visibility 0s;}
 .v6-entry-active .entry-sticky>.intro .scene.feast{flex:0 0 auto!important;width:min(100%,850px,72svh)!important;height:auto!important;aspect-ratio:3/2!important;max-height:none!important;margin:0 auto!important;transform:none!important;animation:none!important;opacity:1!important;}
 .v6-entry-active .entry-sticky>.intro .scene.feast:before{transform:none!important;animation:none!important;background-size:var(--size)!important;background-position:var(--pos)!important;}
@@ -540,6 +540,27 @@ html body .demand-strip article .related-news.related-cards{margin-bottom:0!impo
 html body .demand-strip article .related-cards a.related-card{height:118px!important;min-height:118px!important}
 @media(max-width:767px){html body section.price .refill{width:100%!important;max-width:100%!important;margin-top:28px!important;padding:16px 8px 12px!important}html body section.price .refill .related-news.related-cards{margin-top:14px!important}html body .demand-strip article,html body .demand-strip article+article{padding-bottom:16px!important}html body .demand-strip article .related-news.related-cards{width:100%!important;max-width:280px!important;margin:10px auto 0!important;padding:0!important}html body .demand-strip article .related-cards a.related-card{height:auto!important;min-height:80px!important}html body .demand-strip article .related-card-title{font-size:14px!important}}
 </style>
+<style id="v25-single-scroll">
+.v6-entry-active .entry-sticky>.intro {overflow:hidden!important;scrollbar-width:none!important;}
+.v6-entry-active .entry-sticky>.intro::-webkit-scrollbar {display:none!important;}
+</style>
+<style id="v26-mobile-layout">
+@media(max-width:767px){
+html.mobile-reading body main#story>section.intro{display:flex!important;flex-direction:column!important;align-items:center!important;gap:12px!important}
+html.mobile-reading body main#story>section.intro>.reading{display:contents!important}
+html.mobile-reading body main#story>section.intro>.reading>h2{order:-2!important;text-align:center!important;margin:12px 16px 0!important}
+html.mobile-reading body main#story>section.intro>.scene.feast{order:-1!important}
+html.mobile-reading body main#story>section.intro>.reading>p{width:100%!important;box-sizing:border-box!important;padding-inline:16px!important;margin:0 auto 10px!important}
+html body .related-news.related-cards .related-card-grid{display:grid!important;grid-auto-flow:row!important;grid-template-columns:minmax(0,1fr)!important;grid-auto-columns:auto!important;overflow:visible!important;scroll-snap-type:none!important;gap:10px!important;padding-bottom:0!important}
+html body .related-news.related-cards a.related-card{height:auto!important;min-height:0!important;aspect-ratio:auto!important;flex-direction:row!important;align-items:center!important;padding:12px 14px!important}
+html body .related-news.related-cards .related-card-title{display:block!important;overflow:visible!important;-webkit-line-clamp:unset!important;white-space:normal!important;font-size:15px!important}
+html.mobile-reading body main section.labor .reading h2,html.mobile-reading body main section.price .reading h2,html.mobile-reading body main section.demand .reading h2,html.mobile-reading body main section.labor .reading.staff-copy p{text-align:center!important}
+html.mobile-reading body .ending .ending-text h2,html.mobile-reading body .ending .ending-text h2 .ending-line{text-align:center!important}
+html.mobile-reading body .ending .ending-text h2 .ending-line{display:block!important}
+html.mobile-reading body .ending .ending-text h2 .ending-line+.ending-line:before{content:none!important}
+html body footer.ending p.source{text-align:left!important}
+}
+</style>
 </head>
 <body style="background:#f5f0e5">
 <svg aria-hidden="true" class="filter-defs" focusable="false" height="0" width="0" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -549,7 +570,7 @@ html body .demand-strip article .related-cards a.related-card{height:118px!impor
 <div aria-hidden="true" id="progress"></div>
 <header class="hero" id="top">
 <div class="hero-title"><div class="year-kicker">2026, 우리가 마주한 풍경</div>
-<h1>세계가 찾는 한식,<br/><em>문 닫는 한식당</em></h1>
+<h1>세계가 찾는 한식<br/><em>문 닫는 한식당</em></h1>
 <p>한식이 세계인의 식탁에 오르며<br class="desktop-prose-break"/><span class="mobile-prose-space"> </span>그 어느 때보다 주목받았던 한 해.<br class="desktop-prose-break"/><span class="mobile-prose-space"> </span>한 해의 끝에서<br class="desktop-prose-break"/><span class="mobile-prose-space"> </span>그 밥상을 차려온 사람들의<br class="desktop-prose-break"/><span class="mobile-prose-space"> </span>이야기를 들여다봅니다.</p></div>
 <div class="entry-run"><div class="entry-sticky"><figure aria-label="현대 한식당의 문이 양옆으로 열리는 먹그림" class="facade" id="entrance" role="img">
 <div aria-hidden="true" class="door-track"><div class="door-panel left"></div><div class="door-panel right"></div></div>
